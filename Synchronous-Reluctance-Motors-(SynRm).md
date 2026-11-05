@@ -41,13 +41,14 @@ $$PF_{max} = \frac{\xi - 1}{\xi + 1},$$
 
 so a saliency ratio of 10 gives about 0.82. More layers of flux barriers raise $\xi$.
 
-> **[DIAGRAM 2: d-q plot showing the current vector split between i_d and i_q, with the current angle labeled.]**
-
 ## Why SynRMs Need an Inverter
 
 A SynRM can't simply be plugged into a wall outlet. At standstill, a 60 Hz field rotates far too fast for the rotor to lock onto. Instead, a variable-frequency drive ramps the frequency up from zero and uses field-oriented control to keep the current vector at the right angle to the rotor. This requires rotor position from an encoder or a sensorless estimate. That dependence on control is why SynRMs took so long to become practical. One overview notes the principle is old but could only be fully used "since the recent rise of sophisticated control systems" [2].
 
 > **[DIAGRAM 3: Block diagram of the drive: DC bus → three-phase inverter → SynRM, with current and position feedback into the field-oriented controller.]**
+
+<img width="3000" height="1440" alt="image" src="https://github.com/user-attachments/assets/c1365b20-92a1-470a-9fae-e2a6c422867d" />
+
 
 ## Benefits
 
