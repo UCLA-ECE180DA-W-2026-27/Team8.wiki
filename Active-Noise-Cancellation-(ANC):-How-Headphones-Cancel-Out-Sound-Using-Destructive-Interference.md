@@ -33,14 +33,18 @@ The fit of the headphones also matters a lot. Loosely fitted ear tips or hair in
 
 # Necessary Technologies Behind ANC
 
-ANC uses a couple different technologies. Microphones help take in the surrounding sounds and convert them into electrical signals. Analog-to-digital converters will then sample these signals, and a digital signal processor will apply different filters to the signal to calculate the required anti-noise. After this, a digital-to-analog converter does the opposite and will drive the signal to the speaker.
-The controller must account for the acoustic path between the speaker and the ear. Simply reversing the microphone signal is insufficient because sound propagation and electronic components introduce delays and frequency-dependent changes.
-There are three common arrangements. Feedforward ANC uses an external microphone to detect incoming noise. Feedback ANC uses an internal microphone to measure sound remaining inside the earcup. Hybrid ANC combines both arrangements, allowing the system to use external measurements while correcting residual noise internally. However, the additional microphones and processing increase complexity.
+ANC uses a couple different technologies. Microphones pick up surrounding sounds and convert them into electrical signals. Analog-to-digital converters turn these signals into digital data, which a digital signal processor filters to calculate the anti-noise needed. A digital-to-analog converter then turns the result back into an electrical signal, which is amplified and played through the speaker.
+
+However, canceling noise takes more than simply inverting the microphone signal. The controller also needs to account for processing delays and how sound changes as it travels from the speaker to the ear. Without these adjustments, the anti-noise may not line up with the incoming noise well enough to cancel it.
+
+ANC systems typically use one of three arrangements. Feedforward ANC places a microphone outside the earcup to pick up incoming noise. Feedback ANC uses a microphone inside the earcup to measure the sound that remains. Hybrid ANC combines both approaches, using the outside microphone to detect noise and the inside microphone to help correct what gets through. This gives the system more information to work with, but the extra microphones and processing make the design more complex.
+
 
 <img width="1046" height="994" alt="Screenshot 2026-11-04 203725" src="https://github.com/user-attachments/assets/e3719a32-3e76-41c7-b2ea-83193ea2a2db" />
 
 Figure 3. Feedforward ANC headphone design. An external microphone detects surrounding noise and sends it to the ANC chip. The chip processes this signal to generate anti-noise, which the speaker plays alongside music or voice audio to reduce unwanted sound near the listener’s ear.
-Current Use Cases
+
+# Current Use Cases
 
 ANC is very common in ear buds, headphones, and aviation headsets. If you have ever been in an airplane you would know that there is a constant rumbling noise in the cabin. ANC headphones that the pilots utilize help reduce that persistent noise. In offices or libraries, it is useful to reduce other continuous distractions. 
 
