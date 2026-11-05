@@ -12,7 +12,10 @@ $$\mathcal{R} = \frac{l}{\mu A}$$
 
 Steel has a permeability thousands of times higher than air, so flux strongly prefers to travel through iron. A low-reluctance path also gives a high inductance, since $L = N^2/\mathcal{R}$. If you place a piece of steel in a magnetic field, it feels a force that lines it up so the flux path has the lowest reluctance. A SynRM uses this effect to make torque.
 
-> **[DIAGRAM 1: Cross-section of a SynRM rotor showing the steel flux guides and air flux barriers, with the d-axis (low reluctance) and q-axis (high reluctance) labeled.]**
+> **[DIAGRAM 1: Cross-section of a SynRM rotor showing the steel flux guides and air flux barriers]**
+
+<img width="415" height="397" alt="image" src="https://github.com/user-attachments/assets/050e345a-72db-4db2-8c19-c001b15100fe" />
+
 
 ## How the Rotor Creates Torque
 
