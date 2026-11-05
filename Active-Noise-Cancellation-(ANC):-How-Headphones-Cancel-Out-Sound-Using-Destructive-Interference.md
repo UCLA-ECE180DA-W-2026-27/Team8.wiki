@@ -8,14 +8,14 @@ First, an understanding of what sound is important. Sound is a wave of pressure 
 
 For example, if we express a simple sound signal as a sinusoidal expression p(t) = A sin(2πft), its anti-noise would be the same expression but just negative. The combined expression would then equate to 0.
 
-
+<img width="904" height="400" alt="Screenshot 2026-11-04 203835" src="https://github.com/user-attachments/assets/a354aac9-be3d-4a09-861c-e03f759e91dc" />
 
 Figure 1. Basic operation of active noise cancellation
 The microphone will detect unwanted noise, and the circuit will generate the opposing signal and the earphone will play it to the listener’s ear.
+
 Here, “A” represents the amplitude and so the anti-noise signal would be 180 degrees out of phase with the original noise signal. Noise cancelling headphones would attempt to produce the anti-noise signal near the listener’s ear. Real noise contains many frequencies, so achieving cancellation requires more than generating one inverted sine wave. Microphones measure noise, and a controller shapes the speaker output to counteract it.
 
-
-
+<img width="1204" height="834" alt="Screenshot 2026-11-04 203919" src="https://github.com/user-attachments/assets/7e2b3dee-9364-478b-aa68-9ff0acadf94a" />
 Figure 2. Destructive interference between noise and anti-noise. Incoming noise (A) combines with an opposing sound wave (B), ideally producing a greatly reduced resulting signal (C). The flat dashed line illustrates ideal cancellation; actual headphones leave some residual noise.
 
 
@@ -35,7 +35,9 @@ The fit of the headphones also matters a lot. Loosely fitted ear tips or hair in
 
 ANC uses a couple different technologies. Microphones help take in the surrounding sounds and convert them into electrical signals. Analog-to-digital converters will then sample these signals, and a digital signal processor will apply different filters to the signal to calculate the required anti-noise. After this, a digital-to-analog converter does the opposite and will drive the signal to the speaker.
 The controller must account for the acoustic path between the speaker and the ear. Simply reversing the microphone signal is insufficient because sound propagation and electronic components introduce delays and frequency-dependent changes.
-There are three common arrangements. Feedforward ANC uses an external microphone to detect incoming noise. Feedback ANC uses an internal microphone to measure sound remaining inside the earcup. Hybrid ANC combines both arrangements, allowing the system to use external measurements while correcting residual noise internally. However, the additional microphones and processing increase complexity
+There are three common arrangements. Feedforward ANC uses an external microphone to detect incoming noise. Feedback ANC uses an internal microphone to measure sound remaining inside the earcup. Hybrid ANC combines both arrangements, allowing the system to use external measurements while correcting residual noise internally. However, the additional microphones and processing increase complexity.
+
+<img width="1046" height="994" alt="Screenshot 2026-11-04 203725" src="https://github.com/user-attachments/assets/e3719a32-3e76-41c7-b2ea-83193ea2a2db" />
 
 Figure 3. Feedforward ANC headphone design. An external microphone detects surrounding noise and sends it to the ANC chip. The chip processes this signal to generate anti-noise, which the speaker plays alongside music or voice audio to reduce unwanted sound near the listener’s ear.
 Current Use Cases
