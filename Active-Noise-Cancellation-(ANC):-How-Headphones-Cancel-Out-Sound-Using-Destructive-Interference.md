@@ -15,7 +15,7 @@ The microphone will detect unwanted noise, and the circuit will generate the opp
 
 Here, “A” represents the amplitude and so the anti-noise signal would be 180 degrees out of phase with the original noise signal. Noise cancelling headphones would attempt to produce the anti-noise signal near the listener’s ear. Real noise contains many frequencies, so achieving cancellation requires more than generating one inverted sine wave. Microphones measure noise, and a controller shapes the speaker output to counteract it.
 
-<img width="1204" height="834" alt="Screenshot 2026-11-04 203919" src="https://github.com/user-attachments/assets/7e2b3dee-9364-478b-aa68-9ff0acadf94a" />
+<img width="1204" height="834" alt="Screenshot 2026-11-04 203919" src="https://github.com/user-attachments/assets/7e2b3dee-9364-478b-aa68-9ff0acadf94a"  width="600"/>
 Figure 2. Destructive interference between noise and anti-noise. Incoming noise (A) combines with an opposing sound wave (B), ideally producing a greatly reduced resulting signal (C). The flat dashed line illustrates ideal cancellation; actual headphones leave some residual noise.
 
 
