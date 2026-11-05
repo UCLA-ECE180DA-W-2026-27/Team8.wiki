@@ -1,16 +1,16 @@
-# Synchronous Reluctance Motors (SynRM): How Motors Make Torque Without Magnets
+# Synchronous Reluctance Motors (SynRM): Can Motors Work Without Magnets?
 
 ## Introduction
 
-Most high-performance electric motors, like the ones in electric vehicles, use permanent magnets in the rotor. Those magnets usually contain rare-earth elements like neodymium, which are expensive and come from a small number of suppliers. A synchronous reluctance motor (SynRM) takes a different approach. Its rotor has no magnets and no windings. It is just shaped steel. Even so, a SynRM can spin at a precise speed and reach efficiencies that compete with magnet motors.
+Most electric motors, like the ones in Electric Vehicles, use permanent magnets in the rotor. Those magnets usually contain rare-earth elements (REEs) like neodymium, which are expensive and suffer from supply chain instability. A synchronous reluctance motor (SynRM) takes a different approach, by using a rotor with no magnets and no windings. It contains only shaped steel. Even so, a SynRM can spin at a precise speed and reach efficiencies that compete with magnet motors.
 
 ## What Is Reluctance?
 
-Reluctance is the magnetic version of resistance. Current prefers paths with low resistance, and magnetic flux prefers paths with low reluctance:
+Reluctance is the magnetic analog to resistance. Current prefers paths with low resistance, and magnetic flux prefers paths with low reluctance:
 
 $$\mathcal{R} = \frac{l}{\mu A}$$
 
-Steel has a permeability thousands of times higher than air, so flux strongly prefers to travel through iron. A low-reluctance path also gives a high inductance, since $L = N^2/\mathcal{R}$. If you place a piece of steel in a magnetic field, it feels a force that lines it up so the flux path has the lowest reluctance. A SynRM uses this effect to make torque.
+Steel has a permeability thousands of times higher than air, so flux strongly prefers to travel through steel. A low-reluctance path also gives a high inductance, since the two are inversely proportional: $L = N^2/\mathcal{R}$. If you place a piece of steel in a magnetic field, it feels a force that lines it up so the flux path has the lowest reluctance. A SynRM uses this effect to generate torque.
 
 > **[DIAGRAM 1: Cross-section of a SynRM rotor showing the steel flux guides and air flux barriers]**
 
@@ -19,13 +19,13 @@ Steel has a permeability thousands of times higher than air, so flux strongly pr
 
 ## How the Rotor Creates Torque
 
-The stator of a SynRM looks like the stator of a regular induction motor. Its three-phase windings produce a magnetic field that rotates around the air gap.
+The stator of a SynRM looks like the stator of a regular motor. Its three-phase windings produce a magnetic field that rotates around the air gap.
 
 The rotor is built from stacked steel laminations with slots cut out of them, called flux barriers. This gives the rotor two directions. Along the **d-axis**, flux travels through steel easily, so the inductance $L_d$ is high. Along the **q-axis**, flux has to cross the air barriers, so $L_q$ is low.
 
 The rotor tries to line its d-axis up with the stator field. As the field rotates, the rotor gets pulled along at exactly the same speed, which is why the motor is called *synchronous*.
 
-"No magnets means no torque." It doesn't. The rotor doesn't need its own field. It only needs to be easier to magnetize in one direction than the other.
+The phrase "No magnets means no torque" is not necessarily true. The rotor doesn't need its own field. It only needs to be easier to magnetize in one direction than the other.
 
 ## The Torque Equation
 
