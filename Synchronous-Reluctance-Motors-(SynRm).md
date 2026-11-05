@@ -43,7 +43,7 @@ so a saliency ratio of 10 gives about 0.82. More layers of flux barriers raise $
 
 ## Why SynRMs Need an Inverter
 
-A SynRM can't simply be plugged into a wall outlet. At standstill, a 60 Hz field rotates far too fast for the rotor to lock onto. Instead, a variable-frequency drive ramps the frequency up from zero and uses field-oriented control to keep the current vector at the right angle to the rotor. This requires rotor position from an encoder or a sensorless estimate. That dependence on control is why SynRMs took so long to become practical. One overview notes the principle is old but could only be fully used "since the recent rise of sophisticated control systems" [2].
+A SynRM can't simply be plugged into a simple wall outlet. At standstill, a 60 Hz field rotates far too fast for the rotor to lock onto. Instead, a variable-frequency drive ramps the frequency up from zero and uses field-oriented control (FoC) to keep the current vector at the right angle to the rotor. This requires rotor position from an encoder or an estimate. That dependence on control is why SynRMs took so long to become practical. One overview notes that the principle is old but could only be fully used due to "the recent rise of sophisticated control systems" [2].
 
 > **[DIAGRAM 3: Block diagram of the drive: DC bus → three-phase inverter → SynRM, with current and position feedback into the field-oriented controller.]**
 
@@ -52,11 +52,11 @@ A SynRM can't simply be plugged into a wall outlet. At standstill, a 60 Hz field
 
 ## Benefits
 
-SynRMs need no rare-earth materials, which lowers cost and supply chain risk. With no current in the rotor, there are also no rotor copper losses. KEB Automation lists "No fundamental rotor losses (I2R), no rotor slip" as a key advantage [3]. ABB reports its SynRMs meet the IE5 efficiency class, with "energy losses that are up to 50% lower than those of IE2 induction machines" [4], while fitting the same frame sizes as induction motors.
+The main benefit of SynRMs is that they need no rare-earth materials, which lowers cost and supply chain risk. With no current in the rotor, there are also no rotor copper losses. KEB Automation lists "No fundamental rotor losses (I2R), no rotor slip" as the key advantage [3]. ABB reports its SynRMs meet the IE5 efficiency class, with "energy losses that are up to 50% lower than those of IE2 induction machines" [4], while fitting the same frame sizes as induction motors and requiring no REEs.
 
 ## Challenges and Limitations
 
-Without a magnet providing flux, all of the magnetizing current comes from the stator. This lowers power factor, so the inverter must handle more current than it would for a magnet motor of the same power. The flux barriers also cause torque ripple, which engineers reduce by skewing the rotor or tuning the barrier shapes. Finally, the thin steel bridges holding the rotor together leak some q-axis flux, but making them thinner weakens the rotor at high speed.
+Without a magnet providing flux, all of the magnetizing current comes from the stator. This lowers the power factor, so the inverter must handle more current than it would for a magnet motor of the same power. The flux barriers also cause something called torque ripple, which engineers reduce by skewing the rotor or tuning the barrier shapes. Finally, the thin steel bridges holding the rotor together leak some q-axis flux, but making them thinner weakens the rotor at high speed.
 
 ## Current Use Cases
 
@@ -64,7 +64,7 @@ SynRMs are common in industrial pumps, fans, compressors, and conveyors, where v
 
 ## Conclusion
 
-A synchronous reluctance motor shows that you don't need magnets to build an efficient motor. By giving the rotor an easy and a hard direction for flux, it turns a difference in inductance into torque. Its performance depends on the saliency ratio and on a controller that keeps the current vector at the right angle. As rare-earth supply becomes less certain, it is becoming a practical choice for industry and transportation.
+A synchronous reluctance motor proves that you don't need magnets to build an efficient motor. By giving the rotor an easy and a hard direction for flux, it turns a difference in inductance into rotational force. Its performance depends on the saliency ratio and on a controller that can keep the current vector at the right angle. As rare-earth supply becomes less certain, it is becoming a practical choice for industry and transportation.
 
 ## Sources
 
