@@ -22,7 +22,7 @@ $$
 
 We usually express duty cycle as a percentage. A 25% duty cycle leaves the output high for a quarter of the period. At 75%, that high pulse takes up three quarters. We use frequency for the pulse repetition rate and duty cycle for the fraction of each period spent high. We can set these separately, within the limits of the timer configuration.
 
-<img width="1100" height="430" alt="pwm_load_driver" src="https://github.com/user-attachments/assets/196b5106-c4e4-4633-9a06-368351d754a6" />
+<img width="1100" height="510" alt="pwm_waveforms" src="https://github.com/user-attachments/assets/6c3bd23b-854d-493f-839d-f3c6e69c72cc" />
 
 An ideal active-high signal alternates between 0 V and $V_{\mathrm{high}}$. Its average voltage depends on the duty cycle:
 
@@ -62,7 +62,7 @@ Higher-current LED strips and lamps need a transistor or LED driver with appropr
 
 A microcontroller pin usually can't deliver enough current to power a motor. The PWM signal tells a driver when to switch current from the load supply, as shown below.
 
-<img width="1100" height="510" alt="pwm_waveforms" src="https://github.com/user-attachments/assets/6c3bd23b-854d-493f-839d-f3c6e69c72cc" />
+<img width="1100" height="430" alt="pwm_load_driver" src="https://github.com/user-attachments/assets/196b5106-c4e4-4633-9a06-368351d754a6" />
 
 Size the motor driver or MOSFET stage for the motor's voltage and current requirements. That includes startup and stall current, not just the current while running.
 
