@@ -32,7 +32,7 @@ The MPP moves as conditions change, so the controller must keep finding it.
 
 **Temperature** works differently. In silicon cells, heat slightly raises current but lowers voltage more, so power falls. Commercial crystalline-silicon modules typically lose about 0.45% of power per °C [5]. Panels often run about 30 °C above the air, so cell temperatures above 50 °C are common, costing roughly 12% of rated power [5]. At a 55 °C cell temperature, the example panel drops from 299 W to 264 W, and its MPP voltage shifts from 32.0 V to 28.2 V (Figure 2b). A tracker that stayed at 32.0 V would be in the wrong place.
 
-![P–V curves at two irradiances and two temperatures](<img width="1416" height="563" alt="fig2-irradiance-temperature" src="https://github.com/user-attachments/assets/ab524935-d8a3-45db-8843-2b6e23b8933e" />)
+<img width="1416" height="563" alt="fig2-irradiance-temperature" src="https://github.com/user-attachments/assets/86b3bacb-cf26-4f1e-a0ca-6f7ba3426c39" />
 
 *Figure 2. Clouds mainly scale power down; heat shifts the peak to a lower voltage.*
 
@@ -42,7 +42,7 @@ Panel ratings use **standard test conditions (STC)**: 1,000 W/m² and a 25 °C c
 
 An MPPT system measures the panel's voltage and current, runs an algorithm that decides whether panel voltage should go up or down, and uses a power converter to carry out that decision (Figure 3).
 
-![Block diagram of panel, converter, battery and controller](<img width="1076" height="480" alt="fig3-block-diagram" src="https://github.com/user-attachments/assets/c32a6ecf-3a7b-4ca7-b581-acbf6534fa7d" />)
+<img width="1076" height="480" alt="fig3-block-diagram" src="https://github.com/user-attachments/assets/8c5d1ff5-bc11-416a-9efd-cdc94edee2fc" />
 
 *Figure 3. The controller closes a loop: measure the panel, decide, adjust the converter's duty cycle.*
 
@@ -70,7 +70,7 @@ Perturb and observe (P&O) is the most common MPPT algorithm because it is simple
 
 **Step size is a tradeoff** (Figure 4). Starting from 28 V, 0.5 V steps take 7 steps to come within 1 W of the peak, then settle averaging 298.8 W. Steps of 2 V arrive in 2 steps but rattle between 30 V and 34 V, averaging 294.1 W and losing about 5 W continuously. Many controllers therefore use large steps far from the peak and small steps near it [2].
 
-![P&O traces with 0.5 V and 2 V steps](<img width="1416" height="563" alt="fig4-po-step-size" src="https://github.com/user-attachments/assets/112915e7-034a-41da-bed8-7ab8f77753f4" />)
+<img width="1416" height="563" alt="fig4-po-step-size" src="https://github.com/user-attachments/assets/e917d9d9-6dcc-4d8e-9be8-6d36f394375f" />
 
 *Figure 4. Small steps track slowly but settle precisely; large steps track fast but waste power at the top.*
 
@@ -92,7 +92,7 @@ Dividing by $V$ gives a test using only current and voltage:
 
 $dI/dV$, estimated from two successive measurements, is the incremental conductance; $I/V$ is the instantaneous conductance.
 
-![P–V curve divided into raise-voltage and lower-voltage regions](<img width="1047" height="581" alt="fig5-inccond-regions" src="https://github.com/user-attachments/assets/460b97c2-99a2-485c-9ad5-0d1fdfdc58a3" />)
+<img width="1047" height="581" alt="fig5-inccond-regions" src="https://github.com/user-attachments/assets/2bd68b7a-bc51-4211-a03a-6ce62a61a499" />
 
 *Figure 5. One pair of measurements tells IncCond which side of the peak it is on.*
 
@@ -110,7 +110,8 @@ A **bypass diode** prevents this. It is wired in parallel with a group of cells 
 
 Bypass diodes protect the panel but create multiple peaks in the P–V curve [7]. In Figure 6, one third of the example panel is shaded to 300 W/m². The **global maximum** is 195 W at 20.8 V, where the shaded group is bypassed. A **local maximum** of only 103 W sits at 35.4 V.
 
-![P–V curve with one third shaded, showing two peaks](<img width="995" height="593" alt="fig6-partial-shading" src="https://github.com/user-attachments/assets/4113d3ff-8dc8-4c7d-8ae7-7c5d242c2cf4" />)
+<img width="995" height="593" alt="fig6-partial-shading" src="https://github.com/user-attachments/assets/6e8ebba2-4da2-40ea-a2cc-1c52e086dde3" />
+
 
 *Figure 6. With one third shaded, the higher peak sits at a much lower voltage.*
 
