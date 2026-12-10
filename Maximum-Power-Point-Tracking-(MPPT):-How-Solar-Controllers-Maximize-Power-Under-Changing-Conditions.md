@@ -18,7 +18,7 @@ PV cells convert sunlight into electricity, and cells are combined into modules,
 
 Both endpoints give zero power ($P = V \cdot I$), because either voltage or current is zero. In between lies the **maximum power point (MPP)**, where $V \cdot I$ is greatest. Plotting power against voltage gives the P–V curve (orange). Under uniform sunlight it has a single peak, and MPPT seeks the voltage at that peak.
 
-![I–V and P–V curves of the example panel](<img width="1070" height="639" alt="image" src="https://github.com/user-attachments/assets/573d7e29-d3da-4725-919d-2a4dd09fe6a6" />)
+![I–V and P–V curves of the example panel](https://github.com/user-attachments/assets/573d7e29-d3da-4725-919d-2a4dd09fe6a6)
 
 *Figure 1. The example panel at standard test conditions. Its MPP is 32.0 V × 9.35 A ≈ 299 W. Wired straight to the battery, it is forced to 24 V and delivers 24 V × 9.95 A ≈ 239 W.*
 
