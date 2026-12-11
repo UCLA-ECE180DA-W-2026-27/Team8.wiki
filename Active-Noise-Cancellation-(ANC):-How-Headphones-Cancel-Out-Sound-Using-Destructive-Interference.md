@@ -35,7 +35,7 @@ On the other hand, higher frequencies tend to have significantly shorter periods
 
 A couple of different technologies need to be used in order for ANC to be possible. First, microphones pick up surrounding sounds and convert them into electrical signals. Then, Analog-to-digital converters (ADC) turn those electrical signals into digital data. The digital data then gets filtered by a digital signal processor in order to calculate the necessary anti-noise. Lastly, a digital-to-analog (DAC) converter then turns the digital anti-noise result back into an analog signal, which is amplified and played through the speaker [2], [3].
 
-<img width="600" height="250" alt="Simplified ANC Signal Processing Chain" src="https://github.com/user-attachments/assets/3f5182eb-4773-4ff0-a461-b611afd5780b" />
+<img width="600" height="500" alt="Simplified ANC Signal Processing Chain" src="https://github.com/user-attachments/assets/3f5182eb-4773-4ff0-a461-b611afd5780b" />
 
 
 Figure 3. Simplified signal processing chain of an ANC system. Environmental noise is detected by the reference microphone, processed through the ADC, DSP, DAC, amplifier, and speaker, and then combined with the original noise near the listener’s ear. The error microphone measures the remaining residual noise and sends feedback to the controller.
