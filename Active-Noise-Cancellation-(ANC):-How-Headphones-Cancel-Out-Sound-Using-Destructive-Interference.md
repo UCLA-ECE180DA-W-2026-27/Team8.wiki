@@ -49,9 +49,9 @@ One commonly used adaptive filtering algorithm in ANC systems is the Filtered-x 
 ANC systems typically use one of three arrangements. Feedforward ANC places a microphone outside the earcup (housing that covers the ears) to pick up incoming noise. Although this allows the system to detect noise before it reaches the ear, it is sensitive to headphone fit and cannot directly measure the remaining noise. Feedback ANC uses a microphone inside the earcup to measure the sound that remains. This allows the system to adjust its output based on residual noise. However, an improperly designed feedback system can become unstable and amplify noise rather than reduce it.  Hybrid ANC combines both approaches, using the outside microphone to detect noise and the inside microphone to help correct what gets through. This gives the system more information to work with, but the extra microphones and processing make the design more complex.
 
 
+<img width="1046" height="994" alt="Screenshot 2026-11-04 203725" src="https://github.com/user-attachments/assets/381f1a0b-c669-4825-8598-6a27d5089ead" />
 
-
-Figure 3. Feedforward ANC headphone design. An external microphone detects surrounding noise and sends it to the ANC chip. The chip processes this signal to generate anti-noise, which the speaker plays alongside music or voice audio to reduce unwanted sound near the listener’s ear.
+Figure 4. Feedforward ANC headphone design. An external microphone detects surrounding noise and sends it to the ANC chip. The chip processes this signal to generate anti-noise, which the speaker plays alongside music or voice audio to reduce unwanted sound near the listener’s ear.
 
 # Challenges and Limitations
 
