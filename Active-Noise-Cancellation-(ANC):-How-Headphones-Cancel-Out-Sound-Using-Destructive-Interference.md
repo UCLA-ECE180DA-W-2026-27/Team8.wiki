@@ -33,8 +33,7 @@ On the other hand, higher frequencies tend to have significantly shorter periods
 
 A couple of different technologies need to be used in order for ANC to be possible. First, microphones pick up surrounding sounds and convert them into electrical signals. Then, Analog-to-digital converters (ADC) turn those electrical signals into digital data. The digital data then gets filtered by a digital signal processor in order to calculate the necessary anti-noise. Lastly, a digital-to-analog (DAC) converter then turns the digital anti-noise result back into an analog signal, which is amplified and played through the speaker [2], [3].
 
-
-<img src="https://github.com/user-attachments/assets/7e2b3dee-9364-478b-aa68-9ff0acadf94a" alt="ANC Signal Processing Chain" width="600">
+<img width="1448" height="1086" alt="Simplified ANC Signal Processing Chain" src="https://github.com/user-attachments/assets/3f5182eb-4773-4ff0-a461-b611afd5780b" />
 
 
 Figure 3. Simplified signal processing chain of an ANC system. Environmental noise is detected by the reference microphone, processed through the ADC, DSP, DAC, amplifier, and speaker, and then combined with the original noise near the listener’s ear. The error microphone measures the remaining residual noise and sends feedback to the controller.
@@ -50,7 +49,6 @@ ANC systems typically use one of three arrangements. Feedforward ANC places a mi
 
 
 
-<img width="800" height="400" alt="Screenshot 2026-11-04 203725" src="https://github.com/user-attachments/assets/e3719a32-3e76-41c7-b2ea-83193ea2a2db" />
 
 Figure 3. Feedforward ANC headphone design. An external microphone detects surrounding noise and sends it to the ANC chip. The chip processes this signal to generate anti-noise, which the speaker plays alongside music or voice audio to reduce unwanted sound near the listener’s ear.
 
