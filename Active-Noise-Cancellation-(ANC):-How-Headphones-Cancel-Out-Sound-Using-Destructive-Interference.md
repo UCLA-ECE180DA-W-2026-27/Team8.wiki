@@ -17,7 +17,7 @@ Noise cancelling headphones attempt to produce this anti-noise signal near the l
 Figure 1. Basic operation of active noise cancellation
 The microphone will detect unwanted noise, and the circuit will generate the opposing signal and the earphone will play it to the listener’s ear.
 
-<img width="1530" height="860" alt="Screenshot 2026-11-04 203925" src="https://github.com/user-attachments/assets/4a2e9717-c56e-4c48-9db7-2a9cc888ec78" />
+<img width="600" height="250" alt="Screenshot 2026-11-04 203925" src="https://github.com/user-attachments/assets/4a2e9717-c56e-4c48-9db7-2a9cc888ec78" />
 
 
 Figure 2. Destructive interference between noise and anti-noise. Incoming noise (A) combines with an opposing sound wave (B), ideally producing a greatly reduced resulting signal (C). The flat dashed line illustrates ideal cancellation; actual headphones leave some residual noise.
@@ -35,7 +35,7 @@ On the other hand, higher frequencies tend to have significantly shorter periods
 
 A couple of different technologies need to be used in order for ANC to be possible. First, microphones pick up surrounding sounds and convert them into electrical signals. Then, Analog-to-digital converters (ADC) turn those electrical signals into digital data. The digital data then gets filtered by a digital signal processor in order to calculate the necessary anti-noise. Lastly, a digital-to-analog (DAC) converter then turns the digital anti-noise result back into an analog signal, which is amplified and played through the speaker [2], [3].
 
-<img width="1448" height="1086" alt="Simplified ANC Signal Processing Chain" src="https://github.com/user-attachments/assets/3f5182eb-4773-4ff0-a461-b611afd5780b" />
+<img width="600" height="250" alt="Simplified ANC Signal Processing Chain" src="https://github.com/user-attachments/assets/3f5182eb-4773-4ff0-a461-b611afd5780b" />
 
 
 Figure 3. Simplified signal processing chain of an ANC system. Environmental noise is detected by the reference microphone, processed through the ADC, DSP, DAC, amplifier, and speaker, and then combined with the original noise near the listener’s ear. The error microphone measures the remaining residual noise and sends feedback to the controller.
