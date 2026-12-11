@@ -17,7 +17,8 @@ Noise cancelling headphones attempt to produce this anti-noise signal near the l
 Figure 1. Basic operation of active noise cancellation
 The microphone will detect unwanted noise, and the circuit will generate the opposing signal and the earphone will play it to the listener’s ear.
 
-<img width="600" alt="Destructive interference" src="https://github.com/user-attachments/assets/7e2b3dee-9364-478b-aa68-9ff0acadf94a"/>
+<img width="1530" height="860" alt="Screenshot 2026-11-04 203925" src="https://github.com/user-attachments/assets/4a2e9717-c56e-4c48-9db7-2a9cc888ec78" />
+
 
 Figure 2. Destructive interference between noise and anti-noise. Incoming noise (A) combines with an opposing sound wave (B), ideally producing a greatly reduced resulting signal (C). The flat dashed line illustrates ideal cancellation; actual headphones leave some residual noise.
 
