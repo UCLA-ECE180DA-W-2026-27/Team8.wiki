@@ -10,6 +10,9 @@
 </ul>
 <p>Both parts are made from <strong>laminations</strong>: thin, insulated steel sheets stacked together to reduce wasted energy.</p>
 <p>The stator coils carry <strong>three-phase</strong> current: three sine waves shifted 120° apart. Together they create a magnetic field that rotates around the air gap. In an induction motor the rotor turns slightly slower than this field. In a <em>synchronous</em> motor the rotor turns at exactly the same speed as the field.</p>
+
+<img width="1236" height="923" alt="fig1-motor-cross-section" src="https://github.com/user-attachments/assets/42f16a7b-f645-4ec6-9a6c-afbe91b3cdee" />
+
 <p>&lt;p align="center"&gt;&lt;img src="images/fig1-motor-cross-section.png" width="600" alt="Labeled cross-section of a four-pole SynRM"&gt;&lt;/p&gt;
 &lt;p align="center"&gt;&lt;em&gt;Fig. 1. Cross-section of a SynRM: the stator with copper windings, the air gap, and a steel rotor with air flux barriers. The d-axis (blue) and q-axis (red) are the rotor's easy and hard magnetic directions.&lt;/em&gt;&lt;/p&gt;</p>
 <h2>What Is Reluctance?</h2>
