@@ -45,8 +45,9 @@ Fig. 3. The stator current, of size $I_s$ at angle $\theta$ from the d-axis, spl
 <li>Find the power at 1500 rpm (157 rad/s): $P = T\omega \approx 4.7$ kW.</li>
 </ol>
 <p>At 30° instead of 45°, the same current gives only about 26 N·m. If the rotor were a plain steel cylinder ($L_d = L_q$), it would give no torque at all.</p>
-<p>&lt;p align="center"&gt;&lt;img src="images/fig4-torque-vs-current-angle.png" width="650" alt="Torque versus current angle for three current levels"&gt;&lt;/p&gt;
-&lt;p align="center"&gt;&lt;em&gt;Fig. 4. Torque versus current angle for the example motor (ignoring saturation). Torque peaks at 45° and grows with the square of the current.&lt;/em&gt;&lt;/p&gt;</p>
+<img width="1101" height="666" alt="fig4-torque-vs-current-angle" src="https://github.com/user-attachments/assets/89e28105-78f6-4a88-bc0e-37df253a3bdd" />
+
+<p>Fig. 4. Torque versus current angle for the example motor (ignoring saturation). Torque peaks at 45° and grows with the square of the current.</p>
 <h3>Saliency ratio and power factor</h3>
 <p>Designers describe a rotor by its saliency ratio, $\xi = L_d / L_q$. Staton, Miller, and Wood call this ratio "by far the most important parameter for achieving high power factor" [3]. <strong>Power factor</strong> is the share of the supplied current that does useful work. A lower power factor means the drive and wiring must carry extra current. In the ideal case, the best power factor is</p>
 <p>$$PF_{max} = \frac{\xi - 1}{\xi + 1}.$$</p>
