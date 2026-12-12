@@ -25,8 +25,6 @@ Fig. 1. Cross-section of a SynRM: the stator with copper windings, the air gap, 
 <li><strong>d-axis:</strong> flux can travel through solid steel, so it passes easily. The inductance in this direction, $L_d$, is high.</li>
 <li><strong>q-axis:</strong> flux has to cross the air in the barriers, so it passes poorly. The inductance in this direction, $L_q$, is low.</li>
 </ul>
-<p>&lt;p align="center"&gt;&lt;img width="450" alt="SynRM rotor lamination with flux barriers" src="https://github.com/user-attachments/assets/050e345a-72db-4db2-8c19-c001b15100fe" /&gt;&lt;/p&gt;
-&lt;p align="center"&gt;&lt;em&gt;Fig. 2. SynRM rotor cross-section. Steel paths carry flux along the d-axis, and air flux barriers block it along the q-axis.&lt;/em&gt;&lt;/p&gt;</p>
 <p>Like the nail, the rotor turns to line up its d-axis with the stator's field. As the field rotates, it pulls the rotor along at exactly the same speed. This is why the motor is called <em>synchronous</em>. The rotor does not need a magnetic field of its own. It only needs to be easier to magnetize in one direction than in the other.</p>
 <h2>The Torque Equation</h2>
 <h3>The d-q frame</h3>
