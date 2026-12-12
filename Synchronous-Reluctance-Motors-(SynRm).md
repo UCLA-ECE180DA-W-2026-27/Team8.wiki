@@ -14,7 +14,7 @@
 <img width="1236" height="923" alt="fig1-motor-cross-section" src="https://github.com/user-attachments/assets/42f16a7b-f645-4ec6-9a6c-afbe91b3cdee" />
 
 <p>&lt;p align="center"&gt;&lt;img src="images/fig1-motor-cross-section.png" width="600" alt="Labeled cross-section of a four-pole SynRM"&gt;&lt;/p&gt;
-&lt;p align="center"&gt;&lt;em&gt;Fig. 1. Cross-section of a SynRM: the stator with copper windings, the air gap, and a steel rotor with air flux barriers. The d-axis (blue) and q-axis (red) are the rotor's easy and hard magnetic directions.&lt;/em&gt;&lt;/p&gt;</p>
+Fig. 1. Cross-section of a SynRM: the stator with copper windings, the air gap, and a steel rotor with air flux barriers. The d-axis (blue) and q-axis (red) are the rotor's easy and hard magnetic directions.&lt;/em&gt;&lt;/p&gt;</p>
 <h2>What Is Reluctance?</h2>
 <p>In a circuit, <strong>resistance</strong> describes how much a material resists electric current. <strong>Reluctance</strong> is the magnetic version: how much a path resists magnetic flux. Current follows the path of lowest resistance, and flux follows the path of lowest reluctance:</p>
 <p>$$\mathcal{R} = \frac{l}{\mu A}$$</p>
