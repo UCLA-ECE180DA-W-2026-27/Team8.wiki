@@ -30,8 +30,8 @@ Fig. 1. Cross-section of a SynRM: the stator with copper windings, the air gap, 
 <h3>The d-q frame</h3>
 <p>The three stator currents are sine waves, which makes the math hard to work with. Engineers simplify it by describing the current as a single arrow (a vector) and splitting that arrow into two parts measured along the rotor's axes: $i_d$ along the d-axis and $i_q$ along the q-axis (Fig. 3). This change of view is called the Park transform.</p>
 <p>Because these axes spin with the rotor, the current arrow does not move relative to them. So, at a steady speed, $i_d$ and $i_q$ stay constant like DC currents, which makes the motor much easier to analyze and control.</p>
-<p>&lt;p align="center"&gt;&lt;img src="images/fig3-dq-current-vector.png" width="450" alt="Current vector split into d and q components"&gt;&lt;/p&gt;
-&lt;p align="center"&gt;&lt;em&gt;Fig. 3. The stator current, of size $I_s$ at angle $\theta$ from the d-axis, split into $i_d$ and $i_q$.&lt;/em&gt;&lt;/p&gt;</p>
+<img width="854" height="686" alt="fig3-dq-current-vector" src="https://github.com/user-attachments/assets/6bed57e8-48c5-46d7-8a9a-79a7490537e7" />
+Fig. 3. The stator current, of size $I_s$ at angle $\theta$ from the d-axis, split into $i_d$ and $i_q$.&lt;/em&gt;&lt;/p&gt;</p>
 <h3>Torque</h3>
 <p>For a motor with $p$ pole pairs, the torque is</p>
 <p>$$T = \frac{3}{2}\, p\, (L_d - L_q)\, i_d\, i_q.$$</p>
